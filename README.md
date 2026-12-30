@@ -148,7 +148,7 @@ magic 'W' (0x57) | version (1) | seq (u16 LE) | t_ms (u64 LE) | n (u8) | ch[8][n
 
 | Path | What you'll find |
 |---|---|
-| [`01-hardware/`](01-hardware) | KiCad 10 project, AD8232 / ADS1293 front ends, connector pinouts · Preview the v3.0 [peripherals schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FWalkEEG%2FWalkEEG%2Fblob%2Fmaster%2F01-hardware%2Fwalkeeg_v3.0%2Fwalkeeg_v3.0_peripherals.kicad_sch&view=schematic) and [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FWalkEEG%2FWalkEEG%2Fblob%2Fmaster%2F01-hardware%2Fwalkeeg_v3.0%2Fwalkeeg_v3.0.kicad_pcb&view=pcb) |
+| [`01-hardware/`](01-hardware) | KiCad 10 project, AD8232 / ADS1293 front ends, connector pinouts · ECAD Forge · [v3.0 peripherals schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FWalkEEG%2FWalkEEG%2Fblob%2Fmaster%2F01-hardware%2Fwalkeeg_v3.0%2Fwalkeeg_v3.0_peripherals.kicad_sch&view=schematic) · [v3.0 PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FWalkEEG%2FWalkEEG%2Fblob%2Fmaster%2F01-hardware%2Fwalkeeg_v3.0%2Fwalkeeg_v3.0.kicad_pcb&view=pcb) |
 | [`02-firmware/`](02-firmware) | Zephyr application, board overlays, Kconfig switches |
 | [`05-Flutter program/`](05-Flutter%20program) | Cross-platform app, BLE link, relay service |
 | [`06-website/`](06-website) | Static site source, deployed to S3 + CloudFront |
